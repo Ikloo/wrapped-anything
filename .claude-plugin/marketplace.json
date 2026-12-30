@@ -1,0 +1,17 @@
+{
+  "name": "wrapped-anything",
+  "owner": {
+    "name": "Ikloo"
+  },
+  "metadata": {
+    "description": "Turn any repo, package, company, dataset or topic into a year-in-review story page."
+  },
+  "plugins": [
+    {
+      "name": "wrapped-anything",
+      "source": "./",
+      "description": "Turn any repo, package, company, dataset or topic into a year-in-review story page.",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Corner Bakery *Wrapped*",
+  "period": "2026 so far",
+  "intro": "Every loaf, every regular and one very long Saturday. Sample data for a made-up bakery.",
+  "slides": [
+    { "type": "statement", "title": "2026 was a *big year* for bread.", "note": "The ovens went on. They mostly stayed on." },
+    { "type": "quote", "kicker": "Where it started", "title": "January 2. The first review of the year:", "text": "Came for coffee, left with four loaves and no regrets.", "by": "A regular, 5 stars", "note": "It set the tone.", "source": "Sample reviews export" },
+    { "type": "calendar", "kicker": "Showing up", "title": "Open on *212* days.", "year": 2026, "days": { "2026-01-02": 4, "2026-01-03": 9, "2026-02-14": 30, "2026-03-07": 12, "2026-04-04": 22, "2026-05-16": 41, "2026-06-20": 18, "2026-07-04": 6, "2026-08-22": 15 }, "note": "Longest streak: 26 days in a row.", "source": "Sample till export, Jan 2 to Aug 22" },
+    { "type": "quiz", "kicker": "Quick game", "title": "How many loaves left the oven?", "answer": 18420, "decoys": [7000, 48000], "right": "You know your bread.", "wrong": "Not quite. Here is the real number." },
+    { "type": "number", "kicker": "Out of the oven", "before": "They baked", "value": 18420, "after": "loaves.", "note": "Stacked end to end, that's *5.5 km* of bread at 30 cm each.", "source": "Sample till export" },
+    { "type": "columns", "kicker": "Month by month", "title": "May was the peak.", "items": [ { "name": "Jan", "value": 1500 }, { "name": "Feb", "value": 1900 }, { "name": "Mar", "value": 2100 }, { "name": "Apr", "value": 2400 }, { "name": "May", "value": 3300 }, { "name": "Jun", "value": 2700 }, { "name": "Jul", "value": 2300 }, { "name": "Aug", "value": 2220 } ], "source": "Sample till export" },
+    { "type": "ranking", "kicker": "On repeat", "title": "The most-played bakes.", "items": [ { "name": "Country sourdough", "detail": "6,210 sold" }, { "name": "Almond croissant", "detail": "4,015 sold" }, { "name": "Seeded rye", "detail": "1,870 sold" } ], "note": "Sourdough was the song of the year.", "source": "Sample till export" },
+    { "type": "ranking", "kicker": "The timeline", "title": "How the year went.", "items": [ { "mark": "Jan 2", "name": "Doors open" }, { "mark": "May 16", "name": "Record Saturday", "detail": "412 loaves" }, { "mark": "Aug 1", "name": "Second oven arrives" } ], "source": "Sample owner diary" },
+    { "type": "bars", "kicker": "The lineup", "title": "*Saturday* did the heavy lifting.", "items": [ { "name": "Saturday", "value": 6100 }, { "name": "Friday", "value": 3900 }, { "name": "Sunday", "value": 3500 }, { "name": "Thursday", "value": 2600 }, { "name": "Wednesday", "value": 2320 } ], "source": "Sample till export" },
+    { "type": "split", "kicker": "How people paid", "title": "Mostly by *phone*.", "items": [ { "name": "Phone", "value": 61 }, { "name": "Card", "value": 30 }, { "name": "Cash", "value": 9 } ], "source": "Sample till export" },
+    { "type": "bubbles", "kicker": "The genres", "title": "Four kinds of customer.", "items": [ { "name": "Bread people", "value": 52 }, { "name": "Pastry people", "value": 28 }, { "name": "Coffee only", "value": 14 }, { "name": "Cake orders", "value": 6 } ], "source": "Sample till export, grouped by main item" },
+    { "type": "clock", "kicker": "The bakery clock", "title": "This is an *early bird*.", "hours": [0, 0, 0, 0, 0, 2, 20, 61, 90, 74, 50, 44, 40, 31, 22, 18, 12, 6, 0, 0, 0, 0, 0, 0], "note": "Gone by 5 PM.", "source": "Sample till export, local time" },
+    { "type": "tiles", "kicker": "The receipts", "title": "The little things got counted too.", "items": [ { "value": 87, "label": "times someone asked for the end piece", "note": "They got it." }, { "value": 4.8, "label": "average review score" }, { "value": "05:10", "label": "earliest oven start" }, { "value": 3, "label": "burnt batches", "note": "We don't talk about March." } ], "source": "Sample owner diary and reviews" },
+    { "type": "percentile", "kicker": "How it stacks up", "before": "That puts it in the", "value": 4, "after": "of local bakeries.", "note": "By review score, among 250 listed.", "source": "Sample directory listing" },
+    { "type": "statement", "tease": true, "title": "One more thing.", "note": "This bakery has a personality." },
+    { "type": "persona", "kicker": "The bakery personality", "name": "The Early Riser", "tagline": "Up before the birds, sold out by lunch.", "code": [ { "letter": "E", "word": "Early" }, { "letter": "L", "word": "Loyal" }, { "letter": "S", "word": "Sourdough" }, { "letter": "W", "word": "Weekender" } ], "text": "Half of all sales land before 10 AM and a third of them on a Saturday. The menu is short, and the regulars like it that way.", "traits": [ { "name": "Before 10 AM", "value": 53 }, { "name": "Saturday", "value": 33 } ], "colors": ["#FFC53D", "#E2653A"], "source": "Our reading of the sample till export" }
+  ],
+  "card": {
+    "title": ["Corner Bakery,", "wrapped"],
+    "panel": { "label": "The personality", "name": "The Early Riser", "line": "Early · Loyal · Sourdough · Weekender" },
+    "columns": [ { "title": "Top bakes", "items": ["Country sourdough", "Almond croissant", "Seeded rye"] }, { "title": "Top days", "items": ["Saturday", "Friday", "Sunday"] } ],
+    "stats": [ { "value": 18420, "label": "loaves baked" }, { "value": 212, "label": "days open" }, { "value": 4.8, "label": "review score" }, { "value": "Top 4%", "label": "of local bakeries" } ],
+    "highlight": { "label": "Biggest day", "text": "May 16: 412 loaves" },
+    "footer": "Sample data"
+  }
+}

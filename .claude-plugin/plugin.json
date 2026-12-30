@@ -1,0 +1,12 @@
+{
+  "name": "wrapped-anything",
+  "version": "1.0.0",
+  "description": "Turn any repo, package, company, dataset or topic into a year-in-review story page.",
+  "author": {
+    "name": "Ikloo",
+    "url": "https://github.com/Ikloo"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/Ikloo/wrapped-anything",
+  "repository": "https://github.com/Ikloo/wrapped-anything"
+}

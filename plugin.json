@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "wrapped-anything",
+  "version": "1.0.0",
+  "description": "Turn any repo, package, company, dataset or topic into a year-in-review story page.",
+  "author": {
+    "name": "Ikloo",
+    "url": "https://github.com/Ikloo"
+  },
+  "homepage": "https://github.com/Ikloo/wrapped-anything",
+  "repository": "https://github.com/Ikloo/wrapped-anything",
+  "license": "MIT",
+  "keywords": ["wrapped", "year-in-review", "recap", "story", "git", "github"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Wrapped Anything",
+        "shortDescription": "A year-in-review story about anything",
+        "longDescription": "Name a repo, GitHub account, package, company, channel or dataset. Wrapped finds what its data can show, checks the figures, and builds an animated story page with music, a quiz, a personality and a card to share.",
+        "developerName": "Ikloo",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://github.com/Ikloo/wrapped-anything",
+        "defaultPrompt": [
+          "Make a wrapped of this repo.",
+          "What could a wrapped of this spreadsheet show?",
+          "Make a wrapped of my GitHub year."
+        ],
+        "brandColor": "#000000",
+        "composerIcon": "./.claude-plugin/icon.png",
+        "logo": "./.claude-plugin/icon.png"
+      }
+    }
+  }
+}
